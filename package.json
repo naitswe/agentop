@@ -9,7 +9,6 @@
   },
   "scripts": {
     "build": "tsc",
-    "prepare": "npm run build",
     "start": "node src/index.ts",
     "demo": "node src/index.ts --demo",
     "test": "node --test src/monitor.test.ts",
@@ -19,11 +18,11 @@
     "@json-render/core": "0.24.0",
     "@json-render/tui": "0.24.0",
     "tui": "0.2.1",
-    "typescript": "^5.9.0",
     "zod": "^4.3.6"
   },
   "devDependencies": {
-    "@types/node": "^26.6.12"
+    "@types/node": "^26.6.12",
+    "typescript": "^5.9.0"
   },
   "engines": {
     "node": ">=24"
