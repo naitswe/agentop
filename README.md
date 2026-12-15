@@ -1,4 +1,8 @@
-# agentop
+<p align="center">
+  <img src="assets/logo.png" alt="agentop logo" width="96" />
+</p>
+
+<h1 align="center">agentop</h1>
 
 A real-time terminal monitor for local AI coding agents running on your Linux machine — built with [`@json-render/tui`](https://github.com/vercel-labs/json-render) and [`tui`](https://tui-sdk.dev).
 
