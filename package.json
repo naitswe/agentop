@@ -1,13 +1,15 @@
 {
   "name": "agentop",
   "version": "0.1.0",
-  "description": "Real-time terminal monitor for local AI coding agents (Claude, Codex, OpenCode, omp, Pi, Antigravity, Gemini, Devin, Aider, and more).",
+  "description": "Real-time terminal monitor for local AI coding agents (Claude, Codex, OpenCode, omp, Pi, Antigravity, Gemini, Devin, and more).",
   "private": false,
   "type": "module",
   "bin": {
-    "agentop": "./src/index.ts"
+    "agentop": "./dist/index.js"
   },
   "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build",
     "start": "node src/index.ts",
     "demo": "node src/index.ts --demo",
     "test": "node --test src/monitor.test.ts",
@@ -17,11 +19,11 @@
     "@json-render/core": "0.24.0",
     "@json-render/tui": "0.24.0",
     "tui": "0.2.1",
+    "typescript": "^5.9.0",
     "zod": "^4.3.6"
   },
   "devDependencies": {
-    "@types/node": "^26.6.12",
-    "typescript": "^5.9.0"
+    "@types/node": "^26.6.12"
   },
   "engines": {
     "node": ">=24"
