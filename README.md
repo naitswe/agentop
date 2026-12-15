@@ -47,7 +47,7 @@ A real-time terminal monitor for local AI coding agents running on your Linux ma
 ## Installation
 
 ```bash
-git clone https://github.com/alinayet/agentop.git
+git clone https://github.com/naitswe/agentop.git
 cd agentop
 npm install
 ```
